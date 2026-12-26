@@ -79,6 +79,7 @@ def evaluate_lora_adapter(adapter_dir: Path = ARTIFACTS_DIR / "lora_triage_v1") 
         "canary_memorization_detected": canary_memorized,
         "retain_adapter": (lora_acc >= base_acc) and not canary_memorized,
     }
+    ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)
     (ARTIFACTS_DIR / "experiment6_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     return report
 
