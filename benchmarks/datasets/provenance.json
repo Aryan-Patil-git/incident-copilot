@@ -1,0 +1,135 @@
+{
+  "dataset_version": "incident-bench-v1",
+  "sources": [
+    {
+      "source_id": "DOC-001",
+      "incident_id": "INC-0001",
+      "doc_type": "log",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "train",
+      "content_hash": "5ad3af9d6406847e096d86369c138c0f9705129cdc4f430ba18833e618b44288"
+    },
+    {
+      "source_id": "DOC-002",
+      "incident_id": "INC-0001",
+      "doc_type": "runbook",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "train",
+      "content_hash": "82659f4f8282993b195eaa1f3890237f679bf0cfb7d29b6baeeaf4b2c62ba5b1"
+    },
+    {
+      "source_id": "DOC-003",
+      "incident_id": "INC-0002",
+      "doc_type": "log",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "train",
+      "content_hash": "87268666e96e93a0a187c58cd64cb88404fc872ea3602e60f392d286ec03189b"
+    },
+    {
+      "source_id": "DOC-004",
+      "incident_id": "INC-0003",
+      "doc_type": "log",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "dev",
+      "content_hash": "87799af3ac5e00c31d7795cc54d87e96b0b541f809c4eda24b4a48c46c9a6aa8"
+    },
+    {
+      "source_id": "DOC-005",
+      "incident_id": "INC-0003",
+      "doc_type": "runbook",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "dev",
+      "content_hash": "d8b99577282289979261e3681698e13dd8a95fcb6c677b9f5074fe405f3e3680"
+    },
+    {
+      "source_id": "DOC-006",
+      "incident_id": "INC-0004",
+      "doc_type": "postmortem",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "dev",
+      "content_hash": "5e1ecae96c86a9b3b0a8493d683bf3b1999aa30321b7663752dbcb62fd8a1be7"
+    },
+    {
+      "source_id": "DOC-007",
+      "incident_id": "INC-0005",
+      "doc_type": "log",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "b4c317b21585ba2e109e4eda02b789b78791054d19aa44fda2ef5152a58ae1b5"
+    },
+    {
+      "source_id": "DOC-008",
+      "incident_id": "INC-0005",
+      "doc_type": "pr_diff",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "c9698291dc1db9696ae1ae555f670ab59d25d7bde65c788f7c524d1b9d5282df"
+    },
+    {
+      "source_id": "DOC-009",
+      "incident_id": "INC-0005",
+      "doc_type": "runbook",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "dfda1a43045f73274a85da07139401ddd8a05aab05673d8c68db013566531ab1"
+    },
+    {
+      "source_id": "DOC-010",
+      "incident_id": "INC-0006",
+      "doc_type": "log",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "a40f63536612c3cd91573f1bf06cc6b72be97fffdea2f662958615e2717fc89e"
+    },
+    {
+      "source_id": "DOC-011",
+      "incident_id": "INC-0006",
+      "doc_type": "runbook",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "361f5b25f1a61e81e3581ce88e8a0d06b817f4076a5d8b051ac19ac5173ffcfc"
+    },
+    {
+      "source_id": "DOC-012",
+      "incident_id": "INC-0007",
+      "doc_type": "log",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "fbad8f643448b5b3a44eac60b99efd6ced3975bd7cc1f9fddf5299f8ccac23b6"
+    },
+    {
+      "source_id": "DOC-013",
+      "incident_id": "INC-0008",
+      "doc_type": "postmortem",
+      "origin": "benchmarks/generate_fixtures.py",
+      "classification": "synthetic",
+      "license": "MIT (synthetic benchmark fixture)",
+      "split": "test",
+      "content_hash": "c50c634980be818ec9a1660d384e65cbf9df802e0c0de3119c16500471cbee7d"
+    }
+  ]
+}

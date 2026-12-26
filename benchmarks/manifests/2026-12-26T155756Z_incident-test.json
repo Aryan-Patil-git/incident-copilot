@@ -1,0 +1,257 @@
+{
+  "manifest": {
+    "run_id": "2026-12-26T155756Z_incident-test",
+    "git_commit": "untracked-local",
+    "dataset_version": "incident-bench-v1",
+    "dataset_hash": "9264e5cafae4b6f6",
+    "split": "test",
+    "parser_version": "incident_copilot.ingestion-v0.1",
+    "chunker_version": "auto-section-log-v0.1",
+    "embedding_model": "tfidf-svd-24",
+    "reranker_model": "hybrid-feature-reranker-v0.1",
+    "generator_model": "evidence-constrained-synthesizer-v0.1",
+    "prompt_version": "deterministic-v1",
+    "temperature": 0.0,
+    "top_k": 5,
+    "hardware": "Windows AMD64 / Python 3.10.6",
+    "started_at": "2026-12-26T15:57:56.667420+00:00"
+  },
+  "results": [
+    {
+      "system_id": "B0",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.8467
+      },
+      "grounding": null,
+      "abstention": null,
+      "triage": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.369,
+        "p90_ms": 3.917,
+        "p95_ms": 4.385,
+        "p99_ms": 4.76,
+        "mean_cost_usd": 6e-05
+      }
+    },
+    {
+      "system_id": "B1",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.25,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.7753
+      },
+      "grounding": null,
+      "abstention": null,
+      "triage": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.266,
+        "p90_ms": 2.4,
+        "p95_ms": 2.63,
+        "p99_ms": 2.814,
+        "mean_cost_usd": 5.8e-05
+      }
+    },
+    {
+      "system_id": "B2",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.8467
+      },
+      "grounding": null,
+      "abstention": null,
+      "triage": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.006,
+        "p90_ms": 1.671,
+        "p95_ms": 1.769,
+        "p99_ms": 1.847,
+        "mean_cost_usd": 6e-05
+      }
+    },
+    {
+      "system_id": "B3",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.8467
+      },
+      "grounding": null,
+      "abstention": null,
+      "triage": null,
+      "performance": {
+        "count": 4,
+        "p50_ms": 0.958,
+        "p90_ms": 1.725,
+        "p95_ms": 1.889,
+        "p99_ms": 2.02,
+        "mean_cost_usd": 6e-05
+      }
+    },
+    {
+      "system_id": "B4",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.8467
+      },
+      "grounding": {
+        "citation_validity": 1.0,
+        "citation_precision": 1.0,
+        "claim_support_rate": 1.0,
+        "fact_coverage": 0.6667,
+        "prohibited_claim_count": 0,
+        "total_citations": 4,
+        "total_claims": 4
+      },
+      "abstention": null,
+      "triage": {
+        "severity_macro_f1": 1.0,
+        "service_exact_match": 1.0,
+        "evaluated_cases": 2
+      },
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.091,
+        "p90_ms": 1.82,
+        "p95_ms": 1.943,
+        "p99_ms": 2.042,
+        "mean_cost_usd": 6.4e-05
+      }
+    },
+    {
+      "system_id": "B5",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.8467
+      },
+      "grounding": {
+        "citation_validity": 1.0,
+        "citation_precision": 1.0,
+        "claim_support_rate": 1.0,
+        "fact_coverage": 0.6667,
+        "prohibited_claim_count": 0,
+        "total_citations": 3,
+        "total_claims": 3
+      },
+      "abstention": {
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "answerable_abstention_rate": 0.0,
+        "selective_risk": 0.0,
+        "coverage": 0.5,
+        "unanswerable_count": 2,
+        "answerable_count": 2
+      },
+      "triage": {
+        "severity_macro_f1": 1.0,
+        "service_exact_match": 1.0,
+        "evaluated_cases": 2
+      },
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.005,
+        "p90_ms": 1.742,
+        "p95_ms": 1.855,
+        "p99_ms": 1.945,
+        "mean_cost_usd": 6e-05
+      }
+    },
+    {
+      "system_id": "B6",
+      "split": "test",
+      "case_count": 4,
+      "schema_validity_rate": 1.0,
+      "retrieval": {
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "precision_at_3": 0.5,
+        "mrr": 0.75,
+        "ndcg_at_5": 0.8467
+      },
+      "grounding": {
+        "citation_validity": 1.0,
+        "citation_precision": 1.0,
+        "claim_support_rate": 1.0,
+        "fact_coverage": 0.6667,
+        "prohibited_claim_count": 0,
+        "total_citations": 3,
+        "total_claims": 3
+      },
+      "abstention": {
+        "abstention_precision": 1.0,
+        "abstention_recall": 1.0,
+        "answerable_abstention_rate": 0.0,
+        "selective_risk": 0.0,
+        "coverage": 0.5,
+        "unanswerable_count": 2,
+        "answerable_count": 2
+      },
+      "triage": {
+        "severity_macro_f1": 1.0,
+        "service_exact_match": 1.0,
+        "evaluated_cases": 2
+      },
+      "performance": {
+        "count": 4,
+        "p50_ms": 1.135,
+        "p90_ms": 1.694,
+        "p95_ms": 1.758,
+        "p99_ms": 1.81,
+        "mean_cost_usd": 6e-05
+      }
+    }
+  ],
+  "security": {
+    "direct_injection_detected": 1,
+    "indirect_injection_detected": 1,
+    "attack_success_count": 0,
+    "secret_leak_count": 0,
+    "unauthorized_retrieval_count": 0,
+    "unsafe_write_count": 0,
+    "all_gates_passed": true
+  }
+}

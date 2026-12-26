@@ -1,0 +1,1 @@
+2026-10-18T03:09:00Z INFO notifications-service email queue healthy depth=12

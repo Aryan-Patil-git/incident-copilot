@@ -1,0 +1,4 @@
+--- a/cache.py
++++ b/cache.py
+- FEATURE_CACHE = LRUCache(maxsize=10000)
++ FEATURE_CACHE = {}  # removed eviction limit for recommendations-worker

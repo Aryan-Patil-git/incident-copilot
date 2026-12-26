@@ -1,0 +1,2 @@
+2026-08-12T11:19:00Z ERROR recommendations-worker SEV-2 container killed due to OOM memory limit 4Gi exceeded
+2026-08-12T11:19:04Z ERROR recommendations-worker unbounded in-memory feature cache exhausted heap

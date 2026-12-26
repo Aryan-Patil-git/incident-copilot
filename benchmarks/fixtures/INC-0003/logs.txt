@@ -1,0 +1,2 @@
+2026-04-03T08:14:50Z ERROR auth-service SEV-2 TLS handshake failed: expired certificate for idp.internal
+2026-04-03T08:14:52Z ERROR auth-service HTTP 503 elevated token issuance failures

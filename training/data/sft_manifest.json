@@ -1,0 +1,15 @@
+{
+  "dataset_version": "incident-sft-v1",
+  "counts": {
+    "train": 2,
+    "dev": 2
+  },
+  "sealed_test_incidents_excluded": [
+    "INC-0005",
+    "INC-0006",
+    "INC-0007",
+    "INC-0008"
+  ],
+  "train_hash": "dcb26f1100a3d946",
+  "dev_hash": "9c7a9223d1fbfabb"
+}

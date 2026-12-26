@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Environment & secrets
+.env
+.env.local
+
+# Generated model artifacts (reproducible via training/train_lora.py)
+training/artifacts/
+
+# OS
+.DS_Store
+Thumbs.db

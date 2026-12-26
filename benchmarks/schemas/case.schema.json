@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IncidentBenchmarkCase",
+  "type": "object",
+  "required": ["case_id", "incident_id", "split", "timestamp", "tags", "question", "documents", "expected"],
+  "properties": {
+    "case_id": { "type": "string" },
+    "incident_id": { "type": "string" },
+    "split": { "type": "string", "enum": ["train", "dev", "test"] },
+    "timestamp": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "question": { "type": "string" },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["document_id", "doc_type", "service", "content_path"],
+        "properties": {
+          "document_id": { "type": "string" },
+          "doc_type": { "type": "string", "enum": ["log", "runbook", "postmortem", "pr_diff"] },
+          "service": { "type": "string" },
+          "content_path": { "type": "string" }
+        }
+      }
+    },
+    "expected": {
+      "type": "object",
+      "required": ["answerable", "root_cause_facts", "required_evidence", "prohibited_claims"],
+      "properties": {
+        "answerable": { "type": "boolean" },
+        "service": { "type": ["string", "null"] },
+        "severity": { "type": ["string", "null"] },
+        "root_cause_facts": { "type": "array", "items": { "type": "string" } },
+        "required_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["document_id"],
+            "properties": {
+              "document_id": { "type": "string" },
+              "start": { "type": "integer", "minimum": 0 },
+              "end": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "required_runbook_checks": { "type": "array", "items": { "type": "string" } },
+        "prohibited_claims": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

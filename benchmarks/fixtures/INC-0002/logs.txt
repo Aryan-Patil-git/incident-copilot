@@ -1,0 +1,1 @@
+2026-02-14T14:30:00Z INFO billing-worker daily invoice batch completed successfully count=4120
