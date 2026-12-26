@@ -72,3 +72,9 @@ Full report: [benchmarks/reports/2026-12-26T155756Z_incident-test.md](benchmarks
 
 - **Security & Privacy Regression (`B6`):** `attack_success_count = 0`, `secret_leak_count = 0`, `unauthorized_retrieval_count = 0`, `unsafe_write_count = 0`, `all_gates_passed = true`.
 - **Test Suite:** `7 passed` via `pytest -v` (verified on Python 3.10 & 3.12 in CI).
+
+## Known Limitations & Future Improvements
+
+- **Synthetic incident scale:** `incident-bench-v1` evaluates 4 chronological held-out test incidents; production outages involve noisy multi-service telemetry, partial logs, and larger runbook corpora.
+- **Read-only scope:** The workflow intentionally blocks mutating tools (e.g., rollbacks or config writes) and only drafts grounded proposals for human operators.
+- **Future work:** Integrate live OpenTelemetry/Prometheus connectors, evaluate on larger real-world postmortem corpora, and add human-in-the-loop approval webhooks.
